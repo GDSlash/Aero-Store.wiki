@@ -1,0 +1,24 @@
+= AER Files =
+
+Files with the <code>.aer</code> extension are the app-data packages used by Aero Store. AeroOS fetches these files from a web server for use with its App Store.
+
+== What is an AER file? ==
+
+An <code>.aer</code> file is a ZIP archive. It can contain the files needed for an app, including its icon, its HTML file, and any other dependencies it uses.
+
+The <code>.aer</code> extension identifies the package for AeroOS and its related tools. The file is not intended to be opened and run as a standalone app.
+
+== How AeroOS uses AER files ==
+
+AeroOS fetches app data from a web server. The <code>.aer</code> files in Aero Store provide packaged app data for that purpose.
+
+== Opening an AER file ==
+
+An <code>.aer</code> file can be inspected with AstralIDEA, the editor for AeroOS apps. What happens when you open or use a particular package depends on AeroOS and its associated tools.
+
+== Quick summary ==
+
+* An <code>.aer</code> file is a ZIP archive.
+* It packages app files and any included dependencies.
+* AeroOS uses app data fetched from a web server.
+* The package is intended for AeroOS and its related tools, not as a standalone app.
