@@ -1,0 +1,25 @@
+= AeroOS and Aero Store =
+
+AeroOS and Aero Store are separate parts of the same project.
+
+== AeroOS ==
+
+AeroOS is the operating system that uses the App Store. AeroOS Home is built with vanilla HTML, CSS, and JavaScript and can run in a browser or on a web server.
+
+== Aero Store ==
+
+Aero Store is a repository of app data for AeroOS. Its files are hosted so AeroOS can fetch them from a web server.
+
+== How they work together ==
+
+AeroOS uses its App Store to access app data provided by Aero Store. The repository supplies the data; AeroOS is the system that uses it.
+
+{| class="wikitable"
+! Project !! Role
+|-
+| AeroOS
+| The system that uses the App Store
+|-
+| Aero Store
+| The repository that holds app data for AeroOS to fetch
+|}
