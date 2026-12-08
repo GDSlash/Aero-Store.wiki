@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/GDSlash/AeroOS-Home/assets/misc/Logo.png" alt="aeroOS logo" width="112">
+  <img src="https://githubusercontent.com/SR/m32OtTOFNBRZQjWx7xnAjg1gWA/AeroOS-Home/refs/heads/main/assets/misc/Logo.png" alt="aeroOS logo" width="112">
 
   # aeroOS
 
