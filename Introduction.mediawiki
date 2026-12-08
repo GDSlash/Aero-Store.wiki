@@ -1,0 +1,23 @@
+= Introduction =
+
+Aero Store is the app-data repository for [[AeroOS]]. It gives AeroOS a place to fetch the files used by its App Store from a web server.
+
+== How it works ==
+
+The app data is stored in this repository as <code>.aer</code> files. AeroOS fetches that data from a web server when it needs it. The repository therefore acts as the source of the files AeroOS uses for its App Store.
+
+An <code>.aer</code> file is a ZIP archive containing an app’s files. It is intended to be handled by AeroOS or its associated tools, rather than opened as a standalone app.
+
+== What this repository is—and isn’t ==
+
+Aero Store contains app data for AeroOS. It isn’t AeroOS itself, and the <code>.aer</code> files aren’t ordinary standalone programs.
+
+AeroOS Home, meanwhile, is built with vanilla HTML, CSS, and JavaScript and can run in a browser or on a web server. The store data and AeroOS Home are related parts of the project, but they serve different purposes.
+
+== In short ==
+
+* **AeroOS** uses the App Store.
+* **Aero Store** holds app data for AeroOS to fetch.
+* **<code>.aer</code> files** package app files together for use with AeroOS.
+
+This page explains the general idea behind the repository. It doesn’t cover creating or packaging apps.
