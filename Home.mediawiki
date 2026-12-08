@@ -20,4 +20,4 @@ AeroOS Home is built with vanilla HTML, CSS, and JavaScript. It can run in a bro
 
 This wiki is a guide to the Aero Store repository and the information around it. For now, this page covers the basics; more documentation can be added as the project grows.
 
-[[Category:AeroOS]]
+[[AeroOS]]
