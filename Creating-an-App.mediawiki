@@ -1,0 +1,55 @@
+= Creating an App =
+
+This page explains the basic files and package format used by AeroOS apps. It covers the general structure of an app, but the exact process for creating and editing one depends on AstralIDEA.
+
+== Before you start ==
+
+AeroOS apps are created and edited with '''AstralIDEA''', the code editor for AeroOS apps. At the moment, AstralIDEA is only available on AeroOS through the App Store, so creating apps outside AeroOS is limited.
+
+AeroOS apps have a shared structure. At minimum, an app needs an icon file and an HTML file named <code>Application.html</code>.
+
+== Required files ==
+
+A basic app contains these files:
+
+<pre>
+Icon.png
+Application.html
+</pre>
+
+=== The icon ===
+
+The icon must be a PNG image. Its filename is used to determine the app’s name in AeroOS, not the name of the <code>.aer</code> package.
+
+Make sure the icon is included in the app’s files. Keep its filename and extension consistent with the name AeroOS is expected to use.
+
+=== Application.html ===
+
+<code>Application.html</code> contains the code AeroOS runs when the app is opened. Keep the filename exactly as shown, including capitalization. It is case-sensitive, so a differently capitalized filename may not be recognized as the required file.
+
+== Adding other files ==
+
+An app can include additional files it needs, such as dependencies. These files are packaged along with the icon and <code>Application.html</code>.
+
+Keep any files the app depends on inside the package and make sure the app’s code refers to them using the correct filenames and paths. Only include content you have permission to distribute.
+
+== Packaging the app ==
+
+AeroOS apps are packaged as <code>.aer</code> files. An <code>.aer</code> file is a ZIP archive containing the app’s files.
+
+The package should include the required icon and <code>Application.html</code>, along with any dependencies the app needs. The <code>.aer</code> filename is the package filename; AeroOS uses the icon file’s name to determine the app’s name.
+
+== Basic checklist ==
+
+Before using an app package, check that:
+
+* It contains a PNG icon.
+* It contains a file named exactly <code>Application.html</code>.
+* The icon’s filename is correct for the app name AeroOS should use.
+* Any dependencies the app needs are included.
+* The files are packaged together in a ZIP archive with the <code>.aer</code> extension.
+* You have permission to distribute every file included in the package.
+
+== Notes ==
+
+AstralIDEA is currently the editor for creating and editing AeroOS apps. This page describes the app’s basic files and package format; it does not document AstralIDEA’s interface or provide details about app-specific APIs.
